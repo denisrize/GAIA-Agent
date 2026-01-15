@@ -18,7 +18,14 @@ hf_oauth_scopes:
 
 # 🤖 GAIA Agent
 
+[![Hugging Face Space](https://img.shields.io/badge/🤗%20Hugging%20Face-Space-blue)](https://huggingface.co/spaces/DenisRz/GAIA-Agent)
+[![GAIA Benchmark](https://img.shields.io/badge/GAIA%20Benchmark-Passed-green)](https://huggingface.co/spaces/agents-course/Students_leaderboard)
+
 A general-purpose AI agent built for the **Hugging Face Agents Course** (Unit 4).
+
+**🎯 Successfully passed the [GAIA Benchmark](https://huggingface.co/datasets/gaia-benchmark/GAIA) evaluation!**
+
+👉 **[Try it live on Hugging Face Spaces](https://huggingface.co/spaces/DenisRz/GAIA-Agent)**
 
 ## Features
 
